@@ -1,37 +1,34 @@
-<h1>Hi 👋, I'm Charles Odili</h1>
+# Charles Odili
 
-A backend-heavy Software Engineering Tech Lead, Engineering Manager, and Technical Program Manager. I'm based in Calgary, Canada, where I lead client-facing delivery at a wealth-management technology company — building the platform integrations, APIs and data pipelines that Canadian banks and financial institutions white-label. Before that I built high-throughput backend systems in fintech, and led engineering teams across four African countries.
+Nearly 20 years building software. These days I lead engineering teams, design systems that stay up, and work out how to trust code that AI agents write.
 
-I'm a technology, product and people builder (my [LinkedIn recommendations](https://www.linkedin.com/in/charlesodili/) give some hints).
+Tech Lead, backend-heavy, based in Calgary, Canada.
 
-<br />
+**[charlesodili.com](https://charlesodili.com)** · [Writing](https://charlesodili.com/blog) · [Now](https://charlesodili.com/now) · [LinkedIn](https://www.linkedin.com/in/charlesodili/) · hello@charlesodili.com
 
-- 💬 Ask me about **distributed systems, backend architecture, REST & GraphQL APIs, OpenAPI-driven development, TypeScript/Node.js, Python, high-volume data ingestion, infrastructure-as-code, CI/CD, observability, AI-assisted development, and technical leadership**
+## What I work on
 
-- 📫 Reach me at **chaluwa[at]gmail.com**
+- **Reliable systems.** Distributed systems, backend architecture, REST and GraphQL APIs, OpenAPI-driven development, high-volume data ingestion, infrastructure as code, CI/CD and observability.
+- **Engineering leadership.** Technical leadership of teams, and mentoring engineers across Africa.
+- **AI-assisted engineering.** Running AI agents as a team, and the gates and checks it takes to trust their work.
 
-- 📄 Experience and connections — [linkedin.com/in/charlesodili](https://www.linkedin.com/in/charlesodili/)
+Mostly in TypeScript/Node.js and Python.
 
-- ✍️ Places I've written:
-  1. My dev blog — [chalu.hashnode.dev](https://chalu.hashnode.dev/)
-  2. DevOps & CI/CD — [CI vs CD](https://earthly.dev/blog/ci-vs-cd/) on Earthly
-  3. Web performance — [Comlink and web workers](https://blog.logrocket.com/comlink-web-workers-match-made-in-heaven/) on LogRocket
-  4. TypeScript — [Enforcing correctness across dependent function argument values at compile time](https://chalu.hashnode.dev/using-generics-in-typescript-to-ensure-symmetry-in-function-argument-values)
+## Writing
 
-- 📕 I'm a published author — I wrote a [Java title](https://www.packtpub.com/product/extgwt-rich-internet-application-cookbook/9781849515184) for Packt in 2012.
+New writing lives at [charlesodili.com/blog](https://charlesodili.com/blog). Elsewhere:
 
-- 🌍 I mentor engineers and programs across Africa, including through [TalentQL](https://pipeline.talentql.com/).
+- [CI vs CD](https://earthly.dev/blog/ci-vs-cd/), continuous integration vs. continuous deployment, on the Earthly blog
+- [Comlink and web workers: a match made in heaven](https://blog.logrocket.com/comlink-web-workers-match-made-in-heaven/), on the LogRocket blog
+- [Enforcing correctness across dependent function argument values at compile time](https://chalu.hashnode.dev/using-generics-in-typescript-to-ensure-symmetry-in-function-argument-values), and older posts at [chalu.hashnode.dev](https://chalu.hashnode.dev/)
+- [ExtGWT Rich Internet Application Cookbook](https://www.packtpub.com/product/extgwt-rich-internet-application-cookbook/9781849515184), a Java book for Packt (2012)
 
-- ⚡ Fun facts:
-  1. I've been called "the father of African developers" — I designed and led large training programs, in partnership with Google and Facebook, that reached 100,000+ African software engineers over five years, moving them from junior to intermediate to senior and certifying around 10,000 of them in web, mobile and cloud technologies.
-  2. Earlier in my career, friends called me a "dedicated server". Once I'm faced with a problem, it gets crushed without distraction.
-  3. I was once a bad-ass bass player. I [still play](https://www.youtube.com/watch?v=f587GTn5LN0) sometimes.
+## Selected projects
 
-<br />
+- [smart-search](https://github.com/chalu/smart-search): loading tens of thousands of records into a frontend app and querying them without blocking the UI.
+- [comlink-workers](https://github.com/chalu/comlink-workers): demo that moves work off the main thread with Web Workers and Comlink.
+- [n-tuple-array](https://github.com/chalu/n-tuple-array): iterate over a JavaScript array a configurable number of items at a time.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/chaluwa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="chaluwa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/charlesodili" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="charlesodili" height="30" width="40" /></a>
-<a href="https://medium.com/@chaluwa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@chaluwa" height="30" width="40" /></a>
-</p>
+---
+
+Off the keyboard, I [still play bass](https://www.youtube.com/watch?v=f587GTn5LN0) sometimes.

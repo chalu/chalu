@@ -27,6 +27,7 @@ New writing lives at [charlesodili.com/blog](https://charlesodili.com/blog). Els
 
 - [wole-joko](https://github.com/chalu/wole-joko): a small app that mimics admitting people into an event hall and getting them seated.
 - [n-tuple-array](https://github.com/chalu/n-tuple-array): iterate over a JavaScript array a chosen number of items at a time, instead of one.
+- [analyze-deforestation](https://github.com/chalu/analyze-deforestation): analysing deforestation around the world with SQL and Postgres.
 - [exodus](https://github.com/chalu/exodus): investigating, fixing and migrating a social news aggregator's relational database.
 
 ---

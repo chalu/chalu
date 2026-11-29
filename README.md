@@ -25,9 +25,10 @@ New writing lives at [charlesodili.com/blog](https://charlesodili.com/blog). Els
 
 ## Selected projects
 
-- [smart-search](https://github.com/chalu/smart-search): loading tens of thousands of records into a frontend app and querying them without blocking the UI.
-- [comlink-workers](https://github.com/chalu/comlink-workers): demo that moves work off the main thread with Web Workers and Comlink.
-- [n-tuple-array](https://github.com/chalu/n-tuple-array): iterate over a JavaScript array a configurable number of items at a time.
+- [wole-joko](https://github.com/chalu/wole-joko): a small app that mimics admitting people into an event hall and getting them seated.
+- [n-tuple-array](https://github.com/chalu/n-tuple-array): iterate over a JavaScript array a chosen number of items at a time, instead of one.
+- [analyze-deforestation](https://github.com/chalu/analyze-deforestation): analysing deforestation around the world with SQL and Postgres.
+- [exodus](https://github.com/chalu/exodus): investigating, fixing and migrating a social news aggregator's relational database.
 
 ---
 
